@@ -1,0 +1,29 @@
+/* Polymarket Decimal Odds Converter - Injected Styles */
+
+.pm-decimal-odds {
+  font-weight: 700 !important;
+  font-size: 0.8em !important;
+  margin-left: 4px !important;
+  pointer-events: none !important;
+  white-space: nowrap !important;
+  display: inline-block !important;
+  visibility: visible !important;
+  position: relative !important;
+  z-index: 1 !important;
+  vertical-align: middle !important;
+  padding: 1px 5px !important;
+  border-radius: 4px !important;
+  line-height: 1.4 !important;
+}
+
+/* Dark backgrounds (default) — bright cyan badge */
+.pm-decimal-odds.pm-badge-dark {
+  color: #00ffcc !important;
+  background: rgba(0, 0, 0, 0.6) !important;
+}
+
+/* Light / warm backgrounds (red, orange, yellow, pink) — dark badge */
+.pm-decimal-odds.pm-badge-light {
+  color: #ffffff !important;
+  background: rgba(0, 0, 0, 0.75) !important;
+}
